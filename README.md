@@ -1,5 +1,11 @@
 # jsonschema
 
+<!-- Заглушка: подставить идентификатор репозитория в OpenYellow
+[![OpenYellow](https://openyellow.openintegrations.dev/data/badges/ID.svg)](https://openyellow.org/grid?filter=top&repo=ID)
+-->
+[![telegram chat](https://img.shields.io/badge/telegram-chat-green.svg)](https://t.me/wonder_yellow)
+[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/yellow-hammer/jsonschema)
+
 Валидатор [JSON Schema draft-07](https://json-schema.org/draft-07/json-schema-validation.html) для OneScript.
 
 Схема описывает форму данных один раз - и дальше её можно применять к чему угодно: к телу HTTP-запроса, к конфигурационному файлу, к выгрузке из внешней системы. Вместо десятка ручных `Если ТипЗнч(...) <> Тип("Строка")` получается декларативное описание, которое читается человеком и переиспользуется между сервисами на разных языках.
